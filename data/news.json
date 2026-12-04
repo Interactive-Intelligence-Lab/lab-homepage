@@ -7,20 +7,20 @@
     }
   },
   {
-    "date": "2026-11-16",
-    "title": {
-      "en": "Our paper “Dynamic Blur Guidance for Look-Ahead Gaze in VR Ski Training” was published in the VRST 2026 proceedings.",
-      "ja": "VRスキートレーニングで映像のぼかしを使って視線をコースの先へ誘導する手法を扱った論文が、VRST 2026の予稿集に掲載されました。"
-    },
-    "url": "https://doi.org/10.1145/3822517.3848726"
-  },
-  {
     "date": "2026-09-20",
     "title": {
       "en": "We will host the Interactive Intelligence Symposium in Shanghai. Welcome to attend!",
       "ja": "上海でInteractive Intelligence Symposiumを開催します。皆さまのご参加をお待ちしています！"
     },
     "url": "https://interactive-intelligence-lab.github.io/iis2026-ws-webpage/"
+  },
+  {
+    "date": "2026-09-13",
+    "title": {
+      "en": "Our paper “Dynamic Blur Guidance for Look-Ahead Gaze in VR Ski Training” was accepted to VRST 2026.",
+      "ja": "VRスキートレーニングで映像のぼかしを使って視線をコースの先へ誘導する手法を扱った論文が、VRST 2026に採択されました。"
+    },
+    "url": "https://doi.org/10.1145/3822517.3848726"
   },
   {
     "date": "2026-09-01",

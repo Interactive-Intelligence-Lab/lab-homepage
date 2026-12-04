@@ -36,6 +36,7 @@
     {
       "name": { "en": "Fangyuan Tu", "ja": "涂方圓" },
       "title": { "en": "PhD 2nd Year Student", "ja": "博士課程後期2年" },
+      "pic": "images/members/fangyuan-tu.png",
       "affiliation": { "en": "Xie Lab,\nJapan Advanced Institute of Science and Technology (JAIST)", "ja": "北陸先端科学技術大学院大学\n謝研究室" }
     },
     {
@@ -120,7 +121,9 @@
     {
       "name": { "en": "Chen-Chieh Liao", "ja": "Chen-Chieh Liao" },
       "title": { "en": "Research Assistant Professor", "ja": "特任助教" },
-      "url": "https://scholar.google.com/citations?user=jYJJazcAAAAJ&hl=en"
+      "pic": "images/members/chen-chieh-liao.png",
+      "url": "https://scholar.google.com/citations?user=jYJJazcAAAAJ&hl=en",
+      "affiliation": { "en": "Koike Laboratory,\nInstitute of Science Tokyo", "ja": "東京科学大学\n小池研究室" }
     }
   ]
 }

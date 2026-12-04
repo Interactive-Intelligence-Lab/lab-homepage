@@ -22,6 +22,18 @@
     "doi": "10.1145/3830398.3830536"
   },
   {
+    "authors": "F. Tu, D. Yan, Y. Peng, S. Tan, Y. Zhou, B. Zheng, Z. Li, H. Xie, E. Wu",
+    "title": {
+      "en": "Avatar-DiT: Parametric Multi-View Human Rendering for Interactive Humans using Multi-modal DiT",
+      "ja": "Avatar-DiT: Parametric Multi-View Human Rendering for Interactive Humans using Multi-modal DiT"
+    },
+    "venue": "Pacific Graphics 2026",
+    "year": 2026,
+    "type": "conference",
+    "doi": "10.2312/pg.20261008",
+    "url": "https://diglib.eg.org/items/64cfde00-eaa8-4115-9b1a-ecb4b3ad4358"
+  },
+  {
     "authors": "Y. Peng, J. Song, C. Liao, K. Kitani, H. Koike, E. Wu",
     "title": {
       "en": "InterPet4D: A Multimodal 4D Human-Pet Interaction Dataset for Pet Motion Generation",

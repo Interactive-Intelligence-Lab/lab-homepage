@@ -167,8 +167,9 @@ const DataRenderer = (() => {
         html += `<h3 class="pub-year">${year}</h3>`;
         byYear[year].forEach((p) => {
           const title = I18n.localize(p.title);
-          const titleHtml = p.doi
-            ? `<a href="https://doi.org/${encodeURI(p.doi)}" target="_blank" rel="noopener">${title}</a>`
+          const paperUrl = p.url || (p.doi && `https://doi.org/${encodeURI(p.doi)}`);
+          const titleHtml = paperUrl
+            ? `<a href="${paperUrl}" target="_blank" rel="noopener">${title}</a>`
             : title;
           const typeBadge = `<span class="pub-type-badge pub-type-badge--${p.type}">${p.type}</span>`;
           const awardBadge = p.award

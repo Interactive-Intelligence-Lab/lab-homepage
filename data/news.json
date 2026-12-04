@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-04",
+    "title": {
+      "en": "One paper from our group was accepted to IEEE VR 2027, and four papers were accepted to CHI 2027.",
+      "ja": "当拠点の論文がIEEE VR 2027に1本、CHI 2027に4本採択されました。"
+    }
+  },
+  {
     "date": "2026-11-16",
     "title": {
       "en": "Our paper “Dynamic Blur Guidance for Look-Ahead Gaze in VR Ski Training” was published in the VRST 2026 proceedings.",
@@ -18,9 +25,10 @@
   {
     "date": "2026-09-01",
     "title": {
-      "en": "One paper from our group has been accepted to PG2026. See you in Singapore!",
-      "ja": "当研究拠点の1本の論文がPG2026に採択されました。シンガポールでお会いしましょう！"
-    }
+      "en": "Our paper “Avatar-DiT” on rendering human avatars from multiple viewpoints was accepted to Pacific Graphics 2026 in Singapore.",
+      "ja": "人物アバターを複数の視点から描画する手法「Avatar-DiT」の論文が、シンガポールで開催されるPacific Graphics 2026に採択されました。"
+    },
+    "url": "https://diglib.eg.org/items/64cfde00-eaa8-4115-9b1a-ecb4b3ad4358"
   },
   {
     "date": "2026-08-04",

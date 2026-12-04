@@ -15,7 +15,8 @@
   },
   "home": {
     "about_title": "About",
-    "about_text": "The Interactive Intelligence Research Cluster explores the intersection of human-computer interaction, artificial intelligence, and cognitive science. Our mission is to design intelligent systems that collaborate naturally with humans, augmenting human creativity and decision-making through novel interaction paradigms. We pursue fundamental research in interactive machine learning, multimodal interfaces, and human-AI collaboration, while also building practical systems that bring these ideas into the real world.",
+    "about_text": "We study human movement and build AI for sports coaching, augmented reality, and human–robot collaboration.",
+    "about_image_alt": "Illustrations of 3D human sensing, XR sports coaching, AR assistance, interactive digital humans, motion generation, human–animal interaction, and physical AI and robotics.",
     "news_title": "News",
     "quicklinks_title": "Explore",
     "ql_members": "Members",

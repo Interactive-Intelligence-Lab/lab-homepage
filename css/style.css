@@ -266,6 +266,17 @@ ul {
   max-width: 900px;
 }
 
+.about-image {
+  display: block;
+  margin-top: 20px;
+  cursor: zoom-in;
+}
+
+.about-image img {
+  display: block;
+  width: 100%;
+}
+
 /* ===== News ===== */
 .news-list {
   display: flex;

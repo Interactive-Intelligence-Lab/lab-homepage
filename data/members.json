@@ -11,7 +11,7 @@
     },
     {
       "name": { "en": "Yichen Peng", "ja": "ペン　イーチェン" },
-      "title": { "en": "Research Assistant Professor", "ja": "特任助教" },
+      "title": { "en": "Assistant Professor", "ja": "助教" },
       "initials": "YP",
       "color": "#8e44ad",
       "pic": "images/members/peng.jpg",
@@ -119,7 +119,7 @@
     },
     {
       "name": { "en": "Chen-Chieh Liao", "ja": "Chen-Chieh Liao" },
-      "title": { "en": "Cooperative Research Fellow", "ja": "協力研究者" },
+      "title": { "en": "Research Assistant Professor", "ja": "特任助教" },
       "url": "https://scholar.google.com/citations?user=jYJJazcAAAAJ&hl=en"
     }
   ]

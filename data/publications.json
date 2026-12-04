@@ -1,5 +1,27 @@
 [
   {
+    "authors": "E. Kihara, C.-C. Liao, Y. Peng, H. Koike, E. Wu",
+    "title": {
+      "en": "Dynamic Blur Guidance for Look-Ahead Gaze in VR Ski Training",
+      "ja": "Dynamic Blur Guidance for Look-Ahead Gaze in VR Ski Training"
+    },
+    "venue": "VRST 2026",
+    "year": 2026,
+    "type": "conference",
+    "doi": "10.1145/3822517.3848726"
+  },
+  {
+    "authors": "Y. Taguchi, T. Hirano, M. Kuribayashi, Y. Peng, C.-C. Liao, E. Wu, H. Koike, S. Morishima",
+    "title": {
+      "en": "SnowEcho: End-to-End Blind Skiing Assistance System Using Spatial Audio for Simulated Dynamic Slope",
+      "ja": "SnowEcho: End-to-End Blind Skiing Assistance System Using Spatial Audio for Simulated Dynamic Slope"
+    },
+    "venue": "UIST 2026",
+    "year": 2026,
+    "type": "conference",
+    "doi": "10.1145/3830398.3830536"
+  },
+  {
     "authors": "Y. Peng, J. Song, C. Liao, K. Kitani, H. Koike, E. Wu",
     "title": {
       "en": "InterPet4D: A Multimodal 4D Human-Pet Interaction Dataset for Pet Motion Generation",

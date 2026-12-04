@@ -1,5 +1,13 @@
 [
   {
+    "date": "2026-11-16",
+    "title": {
+      "en": "Our paper “Dynamic Blur Guidance for Look-Ahead Gaze in VR Ski Training” was published in the VRST 2026 proceedings.",
+      "ja": "VRスキートレーニングで映像のぼかしを使って視線をコースの先へ誘導する手法を扱った論文が、VRST 2026の予稿集に掲載されました。"
+    },
+    "url": "https://doi.org/10.1145/3822517.3848726"
+  },
+  {
     "date": "2026-09-20",
     "title": {
       "en": "We will host the Interactive Intelligence Symposium in Shanghai. Welcome to attend!",
@@ -24,9 +32,10 @@
   {
     "date": "2026-08-04",
     "title": {
-      "en": "One paper from our group is accepted to UIST 2026",
-      "ja": "当研究拠点の1本の論文がUIST 2026に採択されました"
-    }
+      "en": "SnowEcho, our paper on spatial audio guidance for blind skiers, was accepted to UIST 2026.",
+      "ja": "空間音響で視覚障害のあるスキーヤーを支援する「SnowEcho」がUIST 2026に採択されました。"
+    },
+    "url": "https://doi.org/10.1145/3830398.3830536"
   },
   {
     "date": "2026-06-02",

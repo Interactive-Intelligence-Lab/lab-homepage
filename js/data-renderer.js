@@ -166,6 +166,10 @@ const DataRenderer = (() => {
         html += `<div class="pub-year-group">`;
         html += `<h3 class="pub-year">${year}</h3>`;
         byYear[year].forEach((p) => {
+          const title = I18n.localize(p.title);
+          const titleHtml = p.doi
+            ? `<a href="https://doi.org/${encodeURI(p.doi)}" target="_blank" rel="noopener">${title}</a>`
+            : title;
           const typeBadge = `<span class="pub-type-badge pub-type-badge--${p.type}">${p.type}</span>`;
           const awardBadge = p.award
             ? `<span class="pub-award-badge">${p.award}</span>`
@@ -173,7 +177,7 @@ const DataRenderer = (() => {
           html += `
           <div class="pub-item" data-type="${p.type}">
             <span class="pub-authors">${p.authors}.</span>
-            <span class="pub-title"> ${I18n.localize(p.title)}.</span>
+            <span class="pub-title"> ${titleHtml}.</span>
             <span class="pub-venue"> ${p.venue}.</span>
             ${typeBadge}${awardBadge}
           </div>`;

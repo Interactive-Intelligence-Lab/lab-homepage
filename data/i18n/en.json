@@ -10,12 +10,10 @@
     "title": "Interactive Intelligence Research Cluster",
     "subtitle": "Institute of Science Tokyo — Department of Computer Science",
     "lab_label": "Institute of Science Tokyo — Dept. of Computer Science",
-    "slogan": "Designing Intelligent Systems\nThat Augment Human Ability",
-    "desc": "We research human-computer interaction, machine learning, and 3D vision to build technologies that enhance how people learn, move, and create."
+    "slogan": "Designing Intelligent System for Interactions",
+    "desc": "We use 3D sensing and AI to study human movement, develop XR tools for sports coaching, and explore how people interact with animals, digital humans, and robots."
   },
   "home": {
-    "about_title": "About",
-    "about_text": "We study human movement and build AI for sports coaching, augmented reality, and human–robot collaboration.",
     "about_image_alt": "Illustrations of 3D human sensing, XR sports coaching, AR assistance, interactive digital humans, motion generation, human–animal interaction, and physical AI and robotics.",
     "news_title": "News",
     "quicklinks_title": "Explore",

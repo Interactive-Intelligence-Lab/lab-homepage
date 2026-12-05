@@ -258,21 +258,12 @@ ul {
   text-transform: uppercase;
 }
 
-/* ===== About ===== */
-.about-text {
-  font-size: 0.95rem;
-  line-height: 1.9;
-  color: var(--color-text);
-  max-width: 900px;
-}
-
-.about-image {
+.research-overview {
   display: block;
-  margin-top: 20px;
   cursor: zoom-in;
 }
 
-.about-image img {
+.research-overview img {
   display: block;
   width: 100%;
 }

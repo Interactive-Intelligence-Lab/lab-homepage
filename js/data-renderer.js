@@ -181,11 +181,7 @@ const DataRenderer = (() => {
     const container = document.getElementById(containerId);
     if (!container) return;
 
-    const [pubs, news] = await Promise.all([
-      fetchJSON("data/publications.json"),
-      fetchJSON("data/news.json").catch(() => []),
-    ]);
-    const acceptanceNotes = news.filter(item => item.publicationYear);
+    const pubs = await fetchJSON("data/publications.json");
     let activeFilter = "all";
 
     function groupBy(records, field) {
@@ -218,15 +214,10 @@ const DataRenderer = (() => {
     function render() {
       const papers = activeFilter === "all" ? pubs : pubs.filter(p => p.type === activeFilter);
       const papersByYear = groupBy(papers, "year");
-      const notesByYear = groupBy(activeFilter === "all" ? acceptanceNotes : [], "publicationYear");
-      const years = new Set([...papersByYear.keys(), ...notesByYear.keys()]);
       let html = "";
-      for (const year of [...years].sort((a, b) => b - a)) {
+      for (const year of [...papersByYear.keys()].sort((a, b) => b - a)) {
         html += `<div class="pub-year-group" id="year-${year}"><h3 class="pub-year">${year}</h3>`;
-        for (const note of notesByYear.get(year) || []) {
-          html += `<p class="pub-acceptance">${I18n.localize(note.title)}</p>`;
-        }
-        for (const [venue, entries] of groupBy(papersByYear.get(year) || [], "venue")) {
+        for (const [venue, entries] of groupBy(papersByYear.get(year), "venue")) {
           const slug = venue.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
           html += `<div class="pub-venue-group" id="venue-${slug}">${entries.map(publicationHtml).join("")}</div>`;
         }

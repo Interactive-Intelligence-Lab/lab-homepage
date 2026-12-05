@@ -212,6 +212,7 @@ ul {
 .hero .container {
   position: relative;
   z-index: 1;
+  width: 100%;
   padding-top: 80px;
   padding-bottom: 80px;
 }
@@ -227,7 +228,6 @@ ul {
 .hero-desc {
   font-size: 1rem;
   opacity: 0.8;
-  max-width: 560px;
   line-height: 1.8;
 }
 
@@ -658,8 +658,7 @@ ul {
   scroll-margin-top: calc(var(--header-height) + 16px);
 }
 
-.pub-venue-group:target,
-.pub-year-group:target .pub-acceptance {
+.pub-venue-group:target {
   background: var(--color-bg-alt);
 }
 

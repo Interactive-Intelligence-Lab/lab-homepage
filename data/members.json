@@ -33,12 +33,6 @@
   ],
   "students": [
     {
-      "name": { "en": "Fangyuan Tu", "ja": "涂方圓" },
-      "title": { "en": "PhD 2nd Year Student", "ja": "博士課程後期2年" },
-      "pic": "images/members/fangyuan-tu.png",
-      "affiliation": { "en": "Xie Lab,\nJapan Advanced Institute of Science and Technology (JAIST)", "ja": "北陸先端科学技術大学院大学\n謝研究室" }
-    },
-    {
       "name": { "en": "Toshihiro Hirano", "ja": "平野稔祐" },
       "title": { "en": "PhD 1st Year Student", "ja": "博士課程後期1年" },
       "initials": "TH",
@@ -46,6 +40,12 @@
       "pic": "images/members/hirano.jpg",
       "url": "https://toshihirano.com/",
       "affiliation": { "en": "Miyafuji Laboratory,\nInstitute of Science Tokyo", "ja": "東京科学大学\n宮藤研究室" }
+    },
+    {
+      "name": { "en": "Fangyuan Tu", "ja": "涂方圓" },
+      "title": { "en": "Visiting PhD Student", "ja": "訪問博士課程学生" },
+      "pic": "images/members/fangyuan-tu.png",
+      "affiliation": { "en": "Xie Lab,\nJapan Advanced Institute of Science and Technology (JAIST)", "ja": "北陸先端科学技術大学院大学\n謝研究室" }
     },
     {
       "name": { "en": "Ziqi Cai", "ja": "Ziqi Cai" },

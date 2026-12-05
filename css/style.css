@@ -428,7 +428,7 @@ ul {
   gap: 16px;
 }
 
-.faculty-grid > .student-card:nth-child(2) {
+.faculty-grid > .student-card:nth-child(3) {
   grid-column-start: 1;
 }
 

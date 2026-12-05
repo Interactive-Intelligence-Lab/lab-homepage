@@ -81,10 +81,10 @@ const DataRenderer = (() => {
           </div>`;
     }
 
-    function renderGroup(members, label) {
+    function renderGroup(members, label, gridClass = "student-grid") {
       if (!members || !members.length) return "";
       let html = `<h3 class="member-group-title">${I18n.localize(label)}</h3>`;
-      html += '<div class="student-grid">';
+      html += `<div class="${gridClass}">`;
       members.forEach((m) => { html += memberCard(m); });
       html += "</div>";
       return html;
@@ -129,7 +129,7 @@ const DataRenderer = (() => {
     function render() {
       let html = "";
       html += renderMessageGroup(data.messages);
-      html += renderGroup(data.faculty, { en: "Faculty & Staff", ja: "教職員" });
+      html += renderGroup(data.faculty, { en: "Faculty & Staff", ja: "教職員" }, "student-grid faculty-grid");
       html += renderGroup(data.students, { en: "Students", ja: "学生" });
       html += renderGroup(data.fellows, { en: "Cooperative Research Fellow", ja: "協力研究者" });
       html += renderGroup(data.industry, { en: "Industry Collaborative Researcher", ja: "民間共同研究員" });

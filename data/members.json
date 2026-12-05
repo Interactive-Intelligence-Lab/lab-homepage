@@ -18,20 +18,20 @@
       "url": "https://puckikk1202.github.io/"
     },
     {
+      "name": { "en": "Ruofan Liu", "ja": "リュー　ローハン" },
+      "title": { "en": "Visiting Researcher", "ja": "客員研究員" },
+      "initials": "RL",
+      "color": "#8e44ad",
+      "pic": "images/members/ruofan.jpg",
+      "url": "https://ruofanliu0129.github.io/Resume/",
+      "affiliation": { "en": "Sony CSL", "ja": "Sony CSL" }
+    },
+    {
       "name": { "en": "Nobuko Maruyama", "ja": "Nobuko Maruyama" },
       "title": { "en": "Secretary", "ja": "秘書" }
     }
   ],
   "students": [
-    {
-      "name": { "en": "Ruofan Liu", "ja": "リュー　ローハン" },
-      "title": { "en": "PhD 3rd Year Student", "ja": "博士課程後期3年" },
-      "initials": "RL",
-      "color": "#8e44ad",
-      "pic": "images/members/ruofan.jpg",
-      "url": "https://ruofanliu0129.github.io/Resume/",
-      "affiliation": { "en": "Koike Laboratory,\nInstitute of Science Tokyo", "ja": "東京科学大学\n小池研究室" }
-    },
     {
       "name": { "en": "Fangyuan Tu", "ja": "涂方圓" },
       "title": { "en": "PhD 2nd Year Student", "ja": "博士課程後期2年" },

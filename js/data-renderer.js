@@ -9,28 +9,64 @@ const DataRenderer = (() => {
   }
 
   // ── News ──
-  async function renderNews(containerId, limit = 5) {
+  async function renderNews(containerId, limit = 6) {
     const container = document.getElementById(containerId);
     if (!container) return;
 
     const news = await fetchJSON("data/news.json");
-    const sorted = news.sort((a, b) => b.date.localeCompare(a.date));
-    const items = sorted.slice(0, limit);
+    news.sort((a, b) => b.date.localeCompare(a.date));
+    const olderNews = document.createElement("div");
+    olderNews.id = containerId + "-older";
+    olderNews.hidden = true;
+    const toggle = document.createElement("button");
+    toggle.type = "button";
+    toggle.className = "news-toggle";
+    toggle.setAttribute("aria-controls", olderNews.id);
 
-    function render() {
-      container.innerHTML = items
-        .map(
-          (item) => `
-        <div class="news-item">
-          <span class="news-date">${item.date}</span>
-          <span class="news-title">${item.url ? `<a href="${item.url}" target="_blank" rel="noopener">${I18n.localize(item.title)}</a>` : I18n.localize(item.title)}</span>
-        </div>`
-        )
-        .join("");
+    const rows = document.createDocumentFragment();
+    const titles = news.map((item, index) => {
+      const row = document.createElement("div");
+      row.className = "news-item";
+      const date = document.createElement("time");
+      date.className = "news-date";
+      date.dateTime = item.date;
+      date.textContent = item.date;
+      const title = document.createElement(item.url ? "a" : "span");
+      title.className = "news-title";
+      if (item.url) {
+        title.href = item.url;
+        if (title.origin !== window.location.origin) {
+          title.target = "_blank";
+          title.rel = "noopener";
+        }
+      }
+      row.append(date, title);
+      (index < limit ? rows : olderNews).append(row);
+      return title;
+    });
+    if (news.length > limit) rows.append(toggle, olderNews);
+    container.replaceChildren(rows);
+
+    function updateToggle() {
+      toggle.setAttribute("aria-expanded", String(!olderNews.hidden));
+      toggle.textContent = I18n.localize(olderNews.hidden
+        ? { en: "Show older news", ja: "過去のニュースを表示" }
+        : { en: "Hide older news", ja: "過去のニュースを閉じる" });
     }
 
-    render();
-    I18n.onChange(render);
+    function updateLanguage() {
+      titles.forEach((title, index) => {
+        title.textContent = I18n.localize(news[index].title);
+      });
+      updateToggle();
+    }
+
+    toggle.addEventListener("click", () => {
+      olderNews.hidden = !olderNews.hidden;
+      updateToggle();
+    });
+    updateLanguage();
+    I18n.onChange(updateLanguage);
   }
 
   // ── Members ──
@@ -145,47 +181,57 @@ const DataRenderer = (() => {
     const container = document.getElementById(containerId);
     if (!container) return;
 
-    const pubs = await fetchJSON("data/publications.json");
+    const [pubs, news] = await Promise.all([
+      fetchJSON("data/publications.json"),
+      fetchJSON("data/news.json").catch(() => []),
+    ]);
+    const acceptanceNotes = news.filter(item => item.publicationYear);
     let activeFilter = "all";
 
-    function render() {
-      const filtered =
-        activeFilter === "all" ? pubs : pubs.filter((p) => p.type === activeFilter);
+    function groupBy(records, field) {
+      const groups = new Map();
+      for (const record of records) {
+        const key = record[field];
+        if (!groups.has(key)) groups.set(key, []);
+        groups.get(key).push(record);
+      }
+      return groups;
+    }
 
-      // Group by year
-      const byYear = {};
-      filtered.forEach((p) => {
-        if (!byYear[p.year]) byYear[p.year] = [];
-        byYear[p.year].push(p);
-      });
-
-      const years = Object.keys(byYear).sort((a, b) => b - a);
-
-      let html = "";
-      years.forEach((year) => {
-        html += `<div class="pub-year-group">`;
-        html += `<h3 class="pub-year">${year}</h3>`;
-        byYear[year].forEach((p) => {
-          const title = I18n.localize(p.title);
-          const paperUrl = p.url || (p.doi && `https://doi.org/${encodeURI(p.doi)}`);
-          const titleHtml = paperUrl
-            ? `<a href="${paperUrl}" target="_blank" rel="noopener">${title}</a>`
-            : title;
-          const typeBadge = `<span class="pub-type-badge pub-type-badge--${p.type}">${p.type}</span>`;
-          const awardBadge = p.award
-            ? `<span class="pub-award-badge">${p.award}</span>`
-            : "";
-          html += `
+    function publicationHtml(p) {
+      const title = I18n.localize(p.title);
+      const paperUrl = p.url || (p.doi && `https://doi.org/${encodeURI(p.doi)}`);
+      const titleHtml = paperUrl
+        ? `<a href="${paperUrl}" target="_blank" rel="noopener">${title}</a>`
+        : title;
+      const typeBadge = `<span class="pub-type-badge pub-type-badge--${p.type}">${p.type}</span>`;
+      const awardBadge = p.award ? `<span class="pub-award-badge">${p.award}</span>` : "";
+      return `
           <div class="pub-item" data-type="${p.type}">
             <span class="pub-authors">${p.authors}.</span>
             <span class="pub-title"> ${titleHtml}.</span>
             <span class="pub-venue"> ${p.venue}.</span>
             ${typeBadge}${awardBadge}
           </div>`;
-        });
-        html += `</div>`;
-      });
+    }
 
+    function render() {
+      const papers = activeFilter === "all" ? pubs : pubs.filter(p => p.type === activeFilter);
+      const papersByYear = groupBy(papers, "year");
+      const notesByYear = groupBy(activeFilter === "all" ? acceptanceNotes : [], "publicationYear");
+      const years = new Set([...papersByYear.keys(), ...notesByYear.keys()]);
+      let html = "";
+      for (const year of [...years].sort((a, b) => b - a)) {
+        html += `<div class="pub-year-group" id="year-${year}"><h3 class="pub-year">${year}</h3>`;
+        for (const note of notesByYear.get(year) || []) {
+          html += `<p class="pub-acceptance">${I18n.localize(note.title)}</p>`;
+        }
+        for (const [venue, entries] of groupBy(papersByYear.get(year) || [], "venue")) {
+          const slug = venue.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+          html += `<div class="pub-venue-group" id="venue-${slug}">${entries.map(publicationHtml).join("")}</div>`;
+        }
+        html += "</div>";
+      }
       container.innerHTML = html;
     }
 
@@ -202,6 +248,8 @@ const DataRenderer = (() => {
     container._setFilter = setFilter;
 
     render();
+    // News links can arrive before the publication groups are in the document.
+    document.getElementById(location.hash.slice(1))?.scrollIntoView({ behavior: "instant" });
     I18n.onChange(render);
   }
 

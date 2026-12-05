@@ -11,7 +11,7 @@
     "subtitle": "Institute of Science Tokyo — Department of Computer Science",
     "lab_label": "Institute of Science Tokyo — Dept. of Computer Science",
     "slogan": "Designing Intelligent System for Interactions",
-    "desc": "We combine Multimodal Sensing, 3D vision, and AI to study human movement, develop XR tools for sports coaching, and explore how people interact with animals, digital humans, and robots."
+    "desc": "We combine Multimodal Sensing, 3D vision, VR/AR, and generative AI to design interactive systems. Our work spans digital agents, skills coaching, human–animal interaction, and robotics."
   },
   "home": {
     "about_image_alt": "Illustrations of 3D human sensing, XR sports coaching, AR assistance, interactive digital humans, motion generation, human–animal interaction, and physical AI and robotics.",
@@ -20,7 +20,9 @@
     "ql_members": "Members",
     "ql_members_desc": "Meet our faculty and students",
     "ql_publications": "Publications",
-    "ql_publications_desc": "Journal and conference papers"
+    "ql_publications_desc": "Journal and conference papers",
+    "ql_contact": "Contact",
+    "ql_contact_desc": "Email and directions to the lab"
   },
   "members": {
     "page_title": "Members",

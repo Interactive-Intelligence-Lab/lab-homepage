@@ -299,6 +299,31 @@ ul {
   color: var(--color-text);
 }
 
+.news-title[href] {
+  text-decoration: underline;
+  text-decoration-color: var(--color-text-muted);
+  text-underline-offset: 0.2em;
+}
+
+.news-toggle {
+  align-self: flex-start;
+  margin: 12px 0;
+  padding: 6px 14px;
+  border: 1px solid var(--color-text-light);
+  border-radius: var(--radius);
+  background: transparent;
+  color: var(--color-text);
+  font: inherit;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.news-toggle:hover,
+.news-toggle:focus-visible {
+  background: var(--color-dark);
+  color: var(--color-white);
+}
+
 /* ===== Quick Links ===== */
 .quick-links {
   display: grid;
@@ -628,7 +653,17 @@ ul {
   line-height: 1.7;
 }
 
-.pub-item:last-child {
+.pub-year-group,
+.pub-venue-group {
+  scroll-margin-top: calc(var(--header-height) + 16px);
+}
+
+.pub-venue-group:target,
+.pub-year-group:target .pub-acceptance {
+  background: var(--color-bg-alt);
+}
+
+.pub-venue-group:last-child .pub-item:last-child {
   border-bottom: none;
 }
 

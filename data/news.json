@@ -4,7 +4,9 @@
     "title": {
       "en": "One paper from our group was accepted to IEEE VR 2027, and four papers were accepted to CHI 2027.",
       "ja": "当拠点の論文がIEEE VR 2027に1本、CHI 2027に4本採択されました。"
-    }
+    },
+    "publicationYear": 2027,
+    "url": "publications.html#year-2027"
   },
   {
     "date": "2026-10-16",
@@ -17,47 +19,50 @@
   {
     "date": "2026-09-13",
     "title": {
-      "en": "Our paper “Dynamic Blur Guidance for Look-Ahead Gaze in VR Ski Training” was accepted to VRST 2026.",
-      "ja": "VRスキートレーニングで映像のぼかしを使って視線をコースの先へ誘導する手法を扱った論文が、VRST 2026に採択されました。"
+      "en": "One paper was accepted to VRST 2026.",
+      "ja": "VRST 2026に論文1本が採択されました。"
     },
-    "url": "https://doi.org/10.1145/3822517.3848726"
+    "url": "publications.html#venue-vrst-2026"
   },
   {
     "date": "2026-09-01",
     "title": {
-      "en": "Our paper “Avatar-DiT” on rendering human avatars from multiple viewpoints was accepted to Pacific Graphics 2026 in Singapore.",
-      "ja": "人物アバターを複数の視点から描画する手法「Avatar-DiT」の論文が、シンガポールで開催されるPacific Graphics 2026に採択されました。"
+      "en": "One paper was accepted to Pacific Graphics 2026.",
+      "ja": "Pacific Graphics 2026に論文1本が採択されました。"
     },
-    "url": "https://diglib.eg.org/items/64cfde00-eaa8-4115-9b1a-ecb4b3ad4358"
+    "url": "publications.html#venue-pacific-graphics-2026"
   },
   {
     "date": "2026-08-04",
     "title": {
-      "en": "Two papers from our group are accepted to ECCV 2026",
-      "ja": "当研究拠点の2本の論文がECCV 2026に採択されました"
-    }
+      "en": "Two papers were accepted to ECCV 2026.",
+      "ja": "ECCV 2026に論文2本が採択されました。"
+    },
+    "url": "publications.html#venue-eccv-2026"
   },
   {
     "date": "2026-08-04",
     "title": {
-      "en": "SnowEcho, our paper on spatial audio guidance for blind skiers, was accepted to UIST 2026.",
-      "ja": "空間音響で視覚障害のあるスキーヤーを支援する「SnowEcho」がUIST 2026に採択されました。"
+      "en": "One paper was accepted to UIST 2026.",
+      "ja": "UIST 2026に論文1本が採択されました。"
     },
-    "url": "https://doi.org/10.1145/3830398.3830536"
+    "url": "publications.html#venue-uist-2026"
   },
   {
     "date": "2026-06-02",
     "title": {
-      "en": "Two papers from our group are accepted to CVPR 2026",
-      "ja": "当研究拠点の2本の論文がCVPR 2026に採択されました"
-    }
+      "en": "Two papers were accepted to CVPR 2026.",
+      "ja": "CVPR 2026に論文2本が採択されました。"
+    },
+    "url": "publications.html#venue-cvpr-2026"
   },
   {
     "date": "2026-04-25",
     "title": {
-      "en": "Our paper on AI Coaching got Best Paper Honorable Mention at CHI 2026",
-      "ja": "AIコーチングに関する論文がCHI 2026でBest Paper Honorable Mentionに選ばれました"
-    }
+      "en": "One paper received a Best Paper Honorable Mention at CHI 2026.",
+      "ja": "CHI 2026で論文1本がBest Paper Honorable Mentionに選ばれました。"
+    },
+    "url": "publications.html#venue-chi-2026"
   },
   {
     "date": "2026-04-01",
